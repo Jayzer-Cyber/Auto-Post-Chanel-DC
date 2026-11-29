@@ -1,6 +1,6 @@
 {
   "versi": "7.0.44",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Kunci token 2 arah Auto-Post & Vend Sniper, opsi lepas token instan, dan perapian frame notif",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
