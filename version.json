@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.44",
-  "maintenance": false,
-  "catatan": "Kunci token 2 arah Auto-Post & Vend Sniper, opsi lepas token instan, dan perapian frame notif",
+  "versi": "7.0.45",
+  "maintenance": true,
+  "catatan": "Multi-Server Marketplace (The Lost Nemo & iHemo's Legacy), Saklar Server ON/OFF, & Salin Pesan 2 Arah",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
