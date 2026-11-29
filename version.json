@@ -1,6 +1,6 @@
 {
   "versi": "7.0.41",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Perketat Anti-Deteksi Bot Moderasi, Limit DC 100% Real-Time, Header/Footer Konsisten, Human Break Kustom, & Auto-Pause Moderasi Per-Token",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
