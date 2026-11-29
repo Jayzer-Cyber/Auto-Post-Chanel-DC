@@ -2,10 +2,13 @@
   "mode_online": true,
   "maintenance": false,
   "voucher_wajib": false,
+  "promo_blocked": [
+    "DC-C059-5FAA-AC0B"
+  ],
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1795938545,
+  "updated_at": 1795941259,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "Jayzer",
