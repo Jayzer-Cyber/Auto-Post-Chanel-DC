@@ -1,6 +1,6 @@
 {
   "versi": "7.0.46",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Multi-Server (Nemo & iHemo), Filter Token Per-Server, Log Gagal [L], & Anti-Ban Auto-Stop",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
