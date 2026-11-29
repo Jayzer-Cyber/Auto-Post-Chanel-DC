@@ -1,6 +1,6 @@
 {
   "versi": "7.0.38",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Upgrade sistem Anti-Ban & Anti-OOM, Vend Sniper & Peak Hour, Remote Control DM + Clipboard, serta Mode Free Promo",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
