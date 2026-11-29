@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.39",
-  "maintenance": false,
-  "catatan": "Tambah kontrol promo per-user dan auto-logout ke menu berbayar",
+  "versi": "7.0.40",
+  "maintenance": true,
+  "catatan": "Perketat Anti-Deteksi Moderasi, Limit DC 100% Real-Time, Human Break Kustom, & Auto-Pause Moderasi Per-Token).",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
