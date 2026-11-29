@@ -1,6 +1,6 @@
 {
   "versi": "7.0.39",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Tambah kontrol promo per-user dan auto-logout ke menu berbayar",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
