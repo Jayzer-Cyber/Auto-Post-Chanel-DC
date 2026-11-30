@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.46",
-  "maintenance": false,
-  "catatan": "Multi-Server (Nemo & iHemo), Filter Token Per-Server, Log Gagal [L], & Anti-Ban Auto-Stop",
+  "versi": "7.0.47",
+  "maintenance": true,
+  "catatan": "\u2022 Perapian frame kotak aktif & word-wrap emoji pada Log Gagal [L], serta penambahan fitur Auto-Fix Format (Anti-Mod) dengan cek jeda DC real-time dan submenu pengaturan lengkap",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
