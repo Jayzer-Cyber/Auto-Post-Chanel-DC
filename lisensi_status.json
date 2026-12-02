@@ -6,12 +6,12 @@
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1796214679,
+  "updated_at": 1796216606,
   "users": {
     "DC-9AE5-4195-35EB": {
-      "nama": "jayzer Web",
+      "nama": "Jayzer Web",
       "aktif": true,
-      "exp_ts": 1796301079
+      "exp_ts": 1796303006
     },
     "DC-C059-5FAA-AC0B": {
       "nama": "Samsung",
