@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.47",
-  "maintenance": false,
-  "catatan": "\u2022 Perapian frame kotak aktif & word-wrap emoji pada Log Gagal [L], serta penambahan fitur Auto-Fix Format (Anti-Mod) dengan cek jeda DC real-time dan submenu pengaturan lengkap",
+  "versi": "7.0.48",
+  "maintenance": true,
+  "catatan": "Perbaikan Mode Promo Base64, pemetaan token murni tanpa auto-duplikat, filter saklar server Nemo/iHemo, akurasi slowmode real-time DC, & pilihan server Vend Finder",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
