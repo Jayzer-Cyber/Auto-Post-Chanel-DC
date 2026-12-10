@@ -1,6 +1,6 @@
 {
   "versi": "7.0.48",
-  "maintenance": false,
+  "maintenance": true,
   "catatan": "Perbaikan Mode Promo Base64, pemetaan token murni tanpa auto-duplikat, filter saklar server Nemo/iHemo, akurasi slowmode real-time DC, & pilihan server Vend Finder",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
