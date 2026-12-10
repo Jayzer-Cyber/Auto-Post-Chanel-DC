@@ -1,6 +1,6 @@
 {
   "versi": "7.0.49",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Perbaikan modul lisensi Mode Promo untuk paket user",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
