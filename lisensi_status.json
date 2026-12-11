@@ -8,11 +8,12 @@
   "tema_app": "natal",
   "tema_bg_url": "",
   "tema_video_url": "https://youtu.be/NG8pZKZv-6Q?si=7zTzkwxp2EKwhwHP",
+  "tema_bgm_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Jingle_Bells_-_Kevin_MacLeod.mp3",
   "promo_blocked": [],
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1796955111,
+  "updated_at": 1796958356,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "Jayzer Web",
