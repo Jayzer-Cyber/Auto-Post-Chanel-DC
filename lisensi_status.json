@@ -5,7 +5,7 @@
   "donasi_world": "PETONGDONATE",
   "donasi_ewallet": "081808442098",
   "donasi_qr_url": "",
-  "tema_app": "natal",
+  "tema_app": "lebaran",
   "tema_bg_url": "",
   "tema_video_url": "https://youtu.be/NG8pZKZv-6Q?si=7zTzkwxp2EKwhwHP",
   "tema_bgm_url": "https://youtu.be/Qw3vp7fjig0?si=squx7VRukKL4NbqL",
@@ -13,7 +13,7 @@
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1796966700,
+  "updated_at": 1796966781,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "Jayzer Web",
