@@ -1,7 +1,7 @@
 {
   "mode_online": true,
   "maintenance": false,
-  "voucher_wajib": false,
+  "voucher_wajib": true,
   "donasi_world": "PETONGDONATE",
   "donasi_ewallet": "081808442098",
   "donasi_qr_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/media/donasi_qris.png?v=1797037100",
@@ -13,7 +13,7 @@
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1797072317,
+  "updated_at": 1797072346,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "Jayzer Web",
