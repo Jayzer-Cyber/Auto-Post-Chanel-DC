@@ -4,7 +4,7 @@
   "voucher_wajib": false,
   "donasi_world": "PETONGDONATE",
   "donasi_ewallet": "081808442098",
-  "donasi_qr_url": "",
+  "donasi_qr_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/media/donasi_qris.png?v=1797037100",
   "tema_app": "natal",
   "tema_bg_url": "",
   "tema_video_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/media/tema_video.mp4?v=1797035023",
@@ -13,7 +13,7 @@
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1797035033,
+  "updated_at": 1797037100,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "Jayzer Web",
