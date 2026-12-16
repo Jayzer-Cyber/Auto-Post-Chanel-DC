@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.61",
-  "maintenance": false,
-  "catatan": "Perbaikan cek lisensi mode promo tanpa voucher dan optimalisasi jeda limit DC per-channel",
+  "versi": "7.0.62",
+  "maintenance": true,
+  "catatan": "Masukkan catatan singkat, misalnya: Penambahan tema Tahun Baru, Imlek, Ramadan & Cyberpunk",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
