@@ -1,6 +1,6 @@
 {
   "versi": "7.0.51",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Perbaikan filter SELL/BUY Vend Finder, koma desimal (7,5 DL), DM/World per segmen, dan menu Voucher CHID",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
