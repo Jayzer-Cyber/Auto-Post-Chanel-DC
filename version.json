@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.60",
-  "maintenance": false,
-  "catatan": "Pembaruan tampilan kategori dan stabilitas",
+  "versi": "7.0.61",
+  "maintenance": true,
+  "catatan": "Perbaikan cek lisensi mode promo tanpa voucher dan optimalisasi jeda limit DC per-channel",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
