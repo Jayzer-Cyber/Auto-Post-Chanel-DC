@@ -1,6 +1,6 @@
 {
   "versi": "7.0.63",
-  "maintenance": true,
+  "maintenance": false,
   "catatan": "Kembalikan rumus jeda DC + 5 menit (300d) dan default impor CHID 300d",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
