@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.65",
-  "maintenance": false,
-  "catatan": "Tambahkan sistem rotasi giliran antrean channel (FIFO / Least-Recently-Sent berbasis last_sent_at) untuk mencegah channel terjebak limit berulang",
+  "versi": "7.0.66",
+  "maintenance": true,
+  "catatan": "Pembaruan tampilan kategori dan stabilitas",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
