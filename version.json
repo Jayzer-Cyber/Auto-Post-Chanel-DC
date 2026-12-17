@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.64",
+  "versi": "7.0.65",
   "maintenance": false,
-  "catatan": "Perketat pengaman rate-limit 1x 429 langsung cooldown 2 jam (7200d) & batas gagal umum 1x",
+  "catatan": "Tambahkan sistem rotasi giliran antrean channel (FIFO / Least-Recently-Sent berbasis last_sent_at) untuk mencegah channel terjebak limit berulang",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
