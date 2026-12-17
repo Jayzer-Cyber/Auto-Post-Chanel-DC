@@ -1,6 +1,6 @@
 {
-  "versi": "7.0.63",
+  "versi": "7.0.64",
   "maintenance": false,
-  "catatan": "Kembalikan rumus jeda DC + 5 menit (300d) dan default impor CHID 300d",
+  "catatan": "Perketat pengaman rate-limit 1x 429 langsung cooldown 2 jam (7200d) & batas gagal umum 1x",
   "url_zip": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/post-dc.zip"
 }
