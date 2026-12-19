@@ -1,6 +1,6 @@
 {
   "mode_online": true,
-  "maintenance": false,
+  "maintenance": true,
   "voucher_wajib": true,
   "donasi_world": "PETONGDONATE",
   "donasi_ewallet": "081808442098",
@@ -13,7 +13,7 @@
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1797668698,
+  "updated_at": 1797668751,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "petong",
