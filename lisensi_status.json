@@ -9,12 +9,12 @@
   "tema_bg_url": "",
   "tema_video_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/media/tema_video.mp4?v=1797511908",
   "tema_bgm_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/media/tema_bgm.mp3?v=1797058678",
-  "maint_bgm_url": "0",
+  "maint_bgm_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/maint_bgm.mp3?v=1797691403",
   "promo_blocked": [],
   "maintenance_whitelist": [
     "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1797691027,
+  "updated_at": 1797691403,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "petong",
