@@ -1,6 +1,6 @@
 {
   "mode_online": true,
-  "maintenance": false,
+  "maintenance": true,
   "voucher_wajib": false,
   "donasi_world": "PETONGDONATE",
   "donasi_ewallet": "081808442098",
@@ -12,7 +12,7 @@
   "maint_bgm_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Auto-Post-Chanel-DC/main/maint_bgm.mp3?v=1797691403",
   "promo_blocked": [],
   "maintenance_whitelist": [],
-  "updated_at": 1797696627,
+  "updated_at": 1797696637,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "petong",
