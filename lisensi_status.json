@@ -12,7 +12,7 @@
   "maint_bgm_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Petong-dc-releases/main/maint_bgm.mp3?v=1797737823",
   "promo_blocked": [],
   "maintenance_whitelist": [],
-  "updated_at": 1797874188,
+  "updated_at": 1797874195,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "petong",
@@ -21,7 +21,7 @@
     },
     "DC-C059-5FAA-AC0B": {
       "nama": "Samsung",
-      "aktif": false,
+      "aktif": true,
       "exp_ts": 1796053884
     }
   }
