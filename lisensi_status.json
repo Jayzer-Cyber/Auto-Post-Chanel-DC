@@ -12,9 +12,10 @@
   "maint_bgm_url": "https://raw.githubusercontent.com/Jayzer-Cyber/Petong-dc-releases/main/maint_bgm.mp3?v=1797737823",
   "promo_blocked": [],
   "maintenance_whitelist": [
-    "DC-093F-8B33-0207"
+    "DC-093F-8B33-0207",
+    "DC-9AE5-4195-35EB"
   ],
-  "updated_at": 1797951036,
+  "updated_at": 1797988665,
   "users": {
     "DC-9AE5-4195-35EB": {
       "nama": "petong",
